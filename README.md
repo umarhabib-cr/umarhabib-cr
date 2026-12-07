@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Umar Habib 👋
 
-<!--
-**umarhabib-cr/umarhabib-cr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & LLM Engineer | Building Intelligent AI Applications
 
-Here are some ideas to get you started:
+I'm passionate about building practical AI-powered applications and exploring how Large Language Models can solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Building
+- 🏥 **MediMind AI** — Healthcare Intelligence
+- 💰 **FinSight AI** — Financial Intelligence
+- 📚 **LearnSphere AI** — Adaptive Learning
+- 🛍️ **ShopGenius AI** — E-commerce Intelligence
+
+### 🛠️ Technologies & Interests
+- Python & FastAPI
+- Artificial Intelligence & Large Language Models
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Automation
+- React & TypeScript
+
+### 🎯 My Goal
+To build useful, reliable, and intelligent AI products while continuously improving my skills in AI and LLM engineering.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/umarhabib-cr
